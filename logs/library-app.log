@@ -1,0 +1,44 @@
+[2026-06-15 07:14:45.645] [INFO] [c.example.library.LibraryApplication] - Starting LibraryApplication using Java 17.0.18 with PID 30760 (C:\Users\lephu\OneDrive\Desktop\Rikkei\WebService\Exam\Exam-SS13\target\classes started by lephu in C:\Users\lephu\OneDrive\Desktop\Rikkei\WebService\Exam\Exam-SS13)
+[2026-06-15 07:14:45.647] [DEBUG] [c.example.library.LibraryApplication] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-06-15 07:14:45.648] [INFO] [c.example.library.LibraryApplication] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:14:45.710] [INFO] [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[2026-06-15 07:14:45.711] [INFO] [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[2026-06-15 07:14:46.459] [INFO] [o.s.d.r.c.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-15 07:14:46.514] [INFO] [o.s.d.r.c.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 48 ms. Found 1 JPA repository interface.
+[2026-06-15 07:14:47.106] [INFO] [o.s.b.w.e.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-06-15 07:14:47.127] [INFO] [o.a.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:14:47.130] [INFO] [o.a.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-06-15 07:14:47.131] [INFO] [o.a.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+[2026-06-15 07:14:47.187] [INFO] [o.a.c.c.C.[Tomcat].[localhost].[/]] - Initializing Spring embedded WebApplicationContext
+[2026-06-15 07:14:47.188] [INFO] [o.s.b.w.s.c.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 1475 ms
+[2026-06-15 07:14:47.410] [INFO] [o.h.jpa.internal.util.LogHelper] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-15 07:14:47.504] [INFO] [org.hibernate.Version] - HHH000412: Hibernate ORM core version 6.4.4.Final
+[2026-06-15 07:14:47.558] [INFO] [o.h.c.i.RegionFactoryInitiator] - HHH000026: Second-level cache disabled
+[2026-06-15 07:14:47.906] [INFO] [o.s.o.j.p.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-15 07:14:47.940] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Starting...
+[2026-06-15 07:14:48.309] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4282ed1b
+[2026-06-15 07:14:48.312] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Start completed.
+[2026-06-15 07:14:49.651] [INFO] [o.h.e.t.j.p.i.JtaPlatformInitiator] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-15 07:14:49.782] [INFO] [o.s.o.j.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:14:50.069] [WARN] [o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-15 07:14:50.431] [INFO] [o.s.b.d.a.OptionalLiveReloadServer] - LiveReload server is running on port 35729
+[2026-06-15 07:14:50.454] [INFO] [o.a.coyote.http11.Http11NioProtocol] - Starting ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:14:50.473] [INFO] [o.s.b.w.e.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path ''
+[2026-06-15 07:14:50.485] [INFO] [c.example.library.LibraryApplication] - Started LibraryApplication in 5.466 seconds (process running for 6.42)
+[2026-06-15 07:15:08.549] [INFO] [o.s.o.j.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:15:08.552] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown initiated...
+[2026-06-15 07:15:08.558] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown completed.
+[2026-06-15 07:15:20.177] [INFO] [c.example.library.BookControllerTest] - Starting BookControllerTest using Java 17.0.18 with PID 10312 (started by lephu in C:\Users\lephu\OneDrive\Desktop\Rikkei\WebService\Exam\Exam-SS13)
+[2026-06-15 07:15:20.178] [DEBUG] [c.example.library.BookControllerTest] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-06-15 07:15:20.179] [INFO] [c.example.library.BookControllerTest] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:15:22.360] [INFO] [o.s.b.t.m.w.SpringBootMockServletContext] - Initializing Spring TestDispatcherServlet ''
+[2026-06-15 07:15:22.360] [INFO] [o.s.t.w.s.TestDispatcherServlet] - Initializing Servlet ''
+[2026-06-15 07:15:22.364] [INFO] [o.s.t.w.s.TestDispatcherServlet] - Completed initialization in 1 ms
+[2026-06-15 07:15:22.408] [INFO] [c.example.library.BookControllerTest] - Started BookControllerTest in 2.782 seconds (process running for 3.982)
+[2026-06-15 07:21:14.311] [INFO] [c.example.library.BookControllerTest] - Starting BookControllerTest using Java 17.0.18 with PID 5440 (started by lephu in C:\Users\lephu\OneDrive\Desktop\Rikkei\WebService\Exam\Exam-SS13)
+[2026-06-15 07:21:14.312] [DEBUG] [c.example.library.BookControllerTest] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-06-15 07:21:14.313] [INFO] [c.example.library.BookControllerTest] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:21:16.439] [INFO] [o.s.b.t.m.w.SpringBootMockServletContext] - Initializing Spring TestDispatcherServlet ''
+[2026-06-15 07:21:16.439] [INFO] [o.s.t.w.s.TestDispatcherServlet] - Initializing Servlet ''
+[2026-06-15 07:21:16.442] [INFO] [o.s.t.w.s.TestDispatcherServlet] - Completed initialization in 2 ms
+[2026-06-15 07:21:16.481] [INFO] [c.example.library.BookControllerTest] - Started BookControllerTest in 2.684 seconds (process running for 3.939)
